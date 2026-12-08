@@ -1,9 +1,10 @@
-import requests
+import json
+from urllib.request import urlopen
 
 def fectch_random_user_freeapi():
     url = "https://prod-main-api-704464-00tre1p1erm.compute.instacloud-edge.com/api/v1/public/randomusers/user/random"
-    response = requests.get(url)
-    data = response.json()
+    with urlopen(url) as response:
+        data = json.load(response)
     # print(f"Response Data:>>>> {str(data)}")  # Debugging line to print the entire response data
      
     
