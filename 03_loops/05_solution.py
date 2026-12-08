@@ -1,4 +1,4 @@
-input_str = "Bhoomii"
+input_str = "Nil"
 
 for char in input_str:
     if input_str.count(char) == 1:
